@@ -1,5 +1,5 @@
 
-In this repository, there are both changes to the **content** (e.g. texts, pictures) and **development** changes (e.g. new features, layout changes - "programmer work"). As both of these changes need to be reviewed, but by different people (specialists for each area), there are **branches** for each area - the `content branch` and the `development branch`. In these branches, the changes in content and in coding/development are made, respectively. 
+In this repository, there are both changes to the **content** (e.g. texts, pictures) and **development** changes (e.g. new features, layout changes - "programmer work"). As both of these changes need to be reviewed, but by different people (specialists for each area), there are **branches** for each area - the `content` branch and the `development` branch. In these branches, the changes in content and in coding/development are made, respectively. 
 
 There is also the `main` branch, which is, as the name suggests, the most important one. All changes that are made in the `main` branch are visible on the website! So before changes are made here, they need to be checked. 
 
@@ -10,3 +10,4 @@ So we created a workflow which ensures that these merge conflicts can **only occ
 The workflow is primarily about the **order** in which new changes that were made in the `content` and `development` branches are merged into each other and the `main` branch. The following picture gives an overview. 
 
 ![git workflow](images/git-workflow.jpg)
+
