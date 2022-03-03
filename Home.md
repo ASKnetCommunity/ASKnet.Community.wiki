@@ -4,7 +4,7 @@ Here you can find all the important info about each platform of #ASKnet.Communit
 
 ASKnet.Commuity is the community of #ASKnet and is operated and developed by it.
 
-![#ASKnet logo](/images/asknet-logo.png)
+![#ASKnet logo](images/asknet-logo.png)
 
 ### [Official Website ->](https://asknet.community/)
 
