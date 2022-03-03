@@ -9,5 +9,5 @@ So we created a workflow which ensures that these merge conflicts can **only occ
 
 The workflow is primarily about the **order** in which new changes that were made in the `content` and `development` branches are merged into each other and the `main` branch. The following picture gives an overview. 
 
-![git workflow](/images/git-workflow.jpg)
+![git workflow](images/git-workflow.jpg)
 
