@@ -8,9 +8,9 @@ Here's a list of the major platforms with links to their websites and Github pro
 
 To find all platforms and stay up to date, visit the official website of #ASKnet.Community. There you can find all projects and all information (e.g. link to the website or Github platform page).
 
-| Website | LEAD | Training |
+| [Website](https://asknet.community/) | [LEAD](https://lead.asknet.community/) | [Training](https://training.asknet.community/) |
 | ------- | ---- | -------- |
-| ![Screenshot ASKnet.community](images/Screenshot_ASKnet-Community.png) | ![Screenshot LEAD](images/Screenshot_LEAD.png) | ![Screenshot ASKtraining](images/Screenshot_ASKtraining.png) |
+| [![Screenshot ASKnet.community](images/Screenshot_ASKnet-Community.png)](https://asknet.community/) | [![Screenshot LEAD](images/Screenshot_LEAD.png)](https://lead.asknet.community/) | [![Screenshot ASKtraining](images/Screenshot_ASKtraining.png)](https://training.asknet.community/) |
 | [Wiki](asknet-community/Home) | [Wiki](https://github.com/ASKnetCommunity/LEAD/wiki) | [Wiki](https://github.com/ASKnetCommunity/Training#asktraining-configurator) |
 | [Github Repo](https://github.com/ASKnetCommunity/ASKnet.Community) | [Github Repo](https://github.com/ASKnetCommunity/LEAD) | [Github Repo](https://github.com/ASKnetCommunity/Training) |
 | [Website](https://asknet.community/) | [Website](https://lead.asknet.community/) | [Website](https://training.asknet.community/) |
