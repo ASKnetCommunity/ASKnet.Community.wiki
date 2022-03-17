@@ -2,7 +2,7 @@
 
 Here you can find all the important info about each platform of #ASKnet.Community and how to use them.
 
-![#ASKnet logo](/images/asknet-logo.png)
+![#ASKnet logo](images/asknet-logo.png)
 
 Here's a list of the major platforms with links to their websites and Github project page.
 
