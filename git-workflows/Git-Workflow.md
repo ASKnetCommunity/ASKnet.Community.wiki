@@ -1,3 +1,8 @@
+# Workflows
+
+We at #ASKnet have been able to gain a lot of experience from Git platforms and have developed some useful workflows along the way. If necessary, please check this section before asking questions that have already been answered many times. Feel free to help yourself from the toolbox and expand it.
+
+## Repository
 
 In this repository, there are both changes to the **content** (e.g. texts, pictures) and **development** changes (e.g. new features, layout changes - "programmer work"). As both of these changes need to be reviewed, but by different people (specialists for each area), there are **branches** for each area - the `content` branch and the `development` branch. In these branches, the changes in content and in coding/development are made, respectively. 
 
