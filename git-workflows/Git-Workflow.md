@@ -24,10 +24,10 @@ If images, texts or documents are to be changed or added, they are initially sto
 
 To do this, you must switch to the Content Branch before making any changes.
 
-![open branch selection](../images/content-changes/open-branch-selection.png)
+![open branch selection](images/content-changes/open-branch-selection.png)
 
-![choose content branch](../images/content-changes/choose-content-branch.png)
+![choose content branch](images/content-changes/choose-content-branch.png)
 
-![change content](../images/content-changes/change-content.png)
+![change content](images/content-changes/change-content.png)
 
 ### Pull Request
