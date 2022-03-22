@@ -4,15 +4,30 @@ We at #ASKnet have been able to gain a lot of experience from Git platforms and 
 
 ## Repository
 
-In this repository, there are both changes to the **content** (e.g. texts, pictures) and **development** changes (e.g. new features, layout changes - "programmer work"). As both of these changes need to be reviewed, but by different people (specialists for each area), there are **branches** for each area - the `content` branch and the `development` branch. In these branches, the changes in content and in coding/development are made, respectively. 
-
-There is also the `main` branch, which is, as the name suggests, the most important one. All changes that are made in the `main` branch are visible on the website! So before changes are made here, they need to be checked. 
-
-When different people work simultaneously on the `content` and `development` branch, there are problems that can occur and that we need to avoid. Specifically, if two people change something in the same file, it can happen that a so-called merge conflict occurs (git doesn`t know how to merge the two changes, as they occured in the same place in the same file). These can usually be resolved quite quickly, but it should be done by an experienced person. 
-
-So we created a workflow which ensures that these merge conflicts can **only occur when a developer makes changes**. 
-
-The workflow is primarily about the **order** in which new changes that were made in the `content` and `development` branches are merged into each other and the `main` branch. The following picture gives an overview. 
+We typically use the following workflow to either add content or make technical changes. Each of these has its own storage, called a branch. Changes can be made in this without changing the branch/location for the public site. The branch for the published page is called: "Main". For the content changes "Content" and for the technical ones "Development".
 
 ![git workflow](images/git-workflow.jpg)
 
+### Main Branch
+
+> :information_source: If the content is changed on the Main Branch, then the public site is also changed with it.
+
+Changes are also never made directly to the Main Branch. They are always made to the respective branch: Content or Development. Only with a so-called Pull Request (Review) the changes are transferred from the Development or Content Branch to the Main Branch and thus the public website is changed.
+
+### Development Branch
+
+All technical changes are made in the development branch. Be it HTML, CSS or Javascript. Once all the changes are made, they are transferred to the Main and Content Branches. This is called a merge and is organized in a pull request and performed transparently. More information about [Pull Request](#Pull-Request).
+
+### Content Branch
+
+If images, texts or documents are to be changed or added, they are initially stored in the Content Branch and only transferred to the Main Branch with a pull request.
+
+To do this, you must switch to the Content Branch before making any changes.
+
+![open branch selection](../images/content-changes/open-branch-selection.png)
+
+![choose content branch](../images/content-changes/choose-content-branch.png)
+
+![change content](../images/content-changes/change-content.png)
+
+### Pull Request
