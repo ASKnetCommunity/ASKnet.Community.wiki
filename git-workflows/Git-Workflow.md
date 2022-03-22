@@ -6,7 +6,15 @@ We at #ASKnet have been able to gain a lot of experience from Git platforms and 
 
 We typically use the following workflow to either add content or make technical changes. Each of these has its own storage, called a branch. Changes can be made in this without changing the branch/location for the public site. The branch for the published page is called: "Main". For the content changes "Content" and for the technical ones "development".
 
-![git workflow](images/git-workflow.jpg)
+![git workflow](images/git-workflow/git-workflow.png)
+
+| Legend |      |
+| -------| ---- |
+| ![merge main to development](images/git-workflow/legend-merge-main-development.png) | Merge Main to development |
+| ![pull request from content to main](images/git-workflow/legend-pull-request-content-main.png) | Pull request from content branch to main |
+| ![pull request from development to main](images/git-workflow/legend-pull-request-development-main.png) | Pull request from development branch to main |
+| ![Pull request from main branch to content](images/git-workflow/legend-pull-request-main-content.png) | Pull request from main branch to content |
+| ![Copy some content to development branch](images/git-workflow/legend-copy-some-content-development.png) | It is possible to copy content to the Development Branch, but please never commit! Only the technical changes!  |
 
 ### main branch
 
