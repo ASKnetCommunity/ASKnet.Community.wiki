@@ -1,16 +1,16 @@
 # Launch Jekyll website locally
 
-This tutorial is about launching a local Jekyll website using Docker on a Linux operating system. For other operating systems, see how to install Docker and Docker Compose yourself and you can continue from step X.
+This tutorial is about launching a local Jekyll website using Docker on a Linux operating system. For other operating systems, see how to install Docker and Docker Compose yourself and you can continue from [Step 3](#step-3---checkout-git-repository-and-start-the-engine).
 
 ## Requirements
 
 - Linux with min. kernel version 3.10
-- docker
-- docker-compose
-- git
-- Recommended: vscodium
+- `docker`
+- `docker-compose`
+- `git`
+- Recommended: `vscodium`
 
-## Step 1 - Install Docker
+## Step 1 - Install Docker (Ubuntu OS)
 
 Installing Docker on a Linux operating system is very simple. Here in this tutorial we will customize the package sources and use the official ones of Docker to really get the latest version of Docker.
 
