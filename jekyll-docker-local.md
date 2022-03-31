@@ -10,7 +10,7 @@ This tutorial is about launching a local Jekyll website using Docker on a Linux 
 - `git`
 - Recommended: `vscodium`
 
-## Step 1 - Install Docker (Ubuntu OS)
+### Step 1 - Install Docker (Ubuntu OS)
 
 Installing Docker on a Linux operating system is very simple. Here in this tutorial we will customize the package sources and use the official ones of Docker to really get the latest version of Docker.
 
