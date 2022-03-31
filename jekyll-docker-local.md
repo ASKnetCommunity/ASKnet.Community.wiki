@@ -83,7 +83,7 @@ Please go to your folder where do want to put the copy of the repository.
 
 To do this, enter the following command in the terminal to check out the repository:
 ```
-git clone git@github.com:ASKnetCommunity/ASKnet.Community.git
+git clone https://github.com/ASKnetCommunity/ASKnet.Community.git
 ```
 Next, switch to the project directory and launch the website.
 ```
