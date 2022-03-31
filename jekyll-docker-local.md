@@ -79,6 +79,8 @@ Now that you have Docker Compose installed, you’re ready to run a “Hello Wor
 
 Now everything is prepared and it is time to check out the wanted repository. In this example, we check out the official website of #ASKnet Community and launch it locally.
 
+Please go to your folder where do want to put the copy of the repository.
+
 To do this, enter the following command in the terminal to check out the repository:
 ```
 git clone git@github.com:ASKnetCommunity/ASKnet.Community.git
