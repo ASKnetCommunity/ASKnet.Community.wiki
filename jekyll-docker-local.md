@@ -65,7 +65,7 @@ sudo chown $USER /var/run/docker.sock
 ```
 Then you’ll verify that the installation was successful by checking the version:
 ```
-docker compose version
+docker-compose version
 ```
 This will print out the version you installed:
 
