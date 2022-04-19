@@ -42,4 +42,4 @@ To do this, you must switch to the content branch before making any changes. Mor
 
 With a pull request you can organize a merge from one branch to the next. As with an issue, a responsible person can be appointed and commented and thus discussed/organized.
 
-More information about [creating a pull request can be found here]().
+More information about [creating a pull request can be found here](pull-request).
