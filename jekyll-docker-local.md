@@ -48,6 +48,24 @@ docker-ce:
      18.03.1~ce~3-0~ubuntu 500
         500 https://download.docker.com/linux/ubuntu bionic/stable amd64 Packages
 ```
+Now you can install docker
+
+```
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+#### Manage Docker as a non-root user
+
+To create the docker group and add your user:
+
+Create the docker group.
+```
+sudo groupadd docker
+```
+Add your user to the docker group.
+```
+sudo usermod -aG docker $USER
+```
+Log out and log back in so that your group membership is re-evaluated.
 
 ### Step 2 - Install docker-compose
 
@@ -65,8 +83,10 @@ sudo chown $USER /var/run/docker.sock
 ```
 Then you’ll verify that the installation was successful by checking the version:
 ```
-docker-compose version
+docker compose version
 ```
+> since v.2.x the command is `docker compose` in older versions you have to use `docker-compose`.
+
 This will print out the version you installed:
 
 Output
