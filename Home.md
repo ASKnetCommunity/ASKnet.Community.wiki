@@ -15,3 +15,5 @@ To find all platforms and stay up to date, visit the official website of #ASKnet
 | [Github Repo](https://github.com/ASKnetCommunity/ASKnet.Community) | [Github Repo](https://github.com/ASKnetCommunity/LEAD) | [Github Repo](https://github.com/ASKnetCommunity/Training) |
 | [Website](https://asknet.community/) | [Website](https://lead.asknet.community/) | [Website](https://training.asknet.community/) |
 | This is the official website of ASKnet Community. There you can find all subprojects and the latest news from #ASKnet. | Local • Expert • Action • Directory (LEAD) is a directory about all local trainers and experts in the different regions with their skills. Find there the right people for your project. | With the training generator you can create a plan for your training. Choose from the different training modules and create your own training plan. |
+
+[**Community Forum**](https://github.com/ASKnetCommunity/ASKnet.Community/discussions) (currently not active)
