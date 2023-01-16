@@ -1,4 +1,4 @@
-## Welcome to the wiki of #ASKnet.Community!
+## Welcome to the Documentation Overview (wiki) of #ASKnet
 
 (Work in progress ... [Issues](https://github.com/ASKnetCommunity/ASKnet.Community/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation))
 
