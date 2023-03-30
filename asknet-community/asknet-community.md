@@ -16,7 +16,7 @@ The official #ASKnet.Community website is of course also running on Github. The 
 | 6. | `Timeline` | The History Milestones of [#ASKnet](https://asknet.community) | [Create issue](https://github.com/ASKnetCommunity/ASKnet.Community/issues/new?assignees=&labels=content-submit%2Cnew-timeline-event&template=new-timeline-event.yml&title=Add+Timeline+Event%3A+) | [Add new timeline event (from issue) to website code ](add-milestone) |
 | 7. | `Contact` | connect with us | [Create issue](https://github.com/ASKnetCommunity/ASKnet.Community/issues/new) | [Update content of contact section in website code](update-contact-section) |
 
-> :info: Issues are ways to write down and manage tasks and not yet direct changes in the website.
+> :exclamation: Issues are ways to write down and manage tasks and not yet direct changes in the website.
 
 ## Technical Documentation
 - Specs
