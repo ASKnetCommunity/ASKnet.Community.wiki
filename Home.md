@@ -1,7 +1,5 @@
 ## Welcome to the Documentation Overview (wiki) of #ASKnet
 
-(Work in progress ... [Issues](https://github.com/ASKnetCommunity/ASKnet.Community/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation))
-
 Here you can find all the important info about each platform of #ASKnet.Community and how to use them.
 
 ![#ASKnet logo](images/asknet-logo.png)
