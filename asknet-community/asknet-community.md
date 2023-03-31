@@ -8,7 +8,7 @@ The official #ASKnet.Community website is of course also running on Github.
 ## How to navigate
 | Number | Name | Description | Beginner | Expert |
 | ------ | ---- | ----------- | -------- | ------ |
-| 1. | `About` | #ASKnet - Who we are, what values an mission we commit to | | [**Update content of about section in website code**](../update-about-section) |
+| 1. | `About` | #ASKnet - Who we are, what values an mission we commit to | | [**Update content of about section in website code**](update-about-section) |
 | 2. | `Hubs` | The organisations who stand behind the "Access to Skills and Knowledge network" | [**Submit via new issue**](https://github.com/ASKnetCommunity/ASKnet.Community/issues/new?assignees=&labels=content-submit%2Cnew-hub&template=new-hub.yml&title=Add+Hub%3A+) | [**Add hub (from issue) to website code**](../add-hub) |
 | 3. | `Experts` | [L.E.A.D](https://lead.asknet.community) the Local Expert Action Directory are the people who shape #ASKnet |  | [**Wiki (Documentation)**](https://github.com/ASKnetCommunity/LEAD/wiki) |
 | 4. | `Resources` | Open Educational Training Resources to be used for [#ASKtraining](https://training.asknet.community) | [**Submit via new issue**](https://github.com/ASKnetCommunity/ASKnet.Community/issues/new?assignees=&labels=content-submit%2Cnew-resource&template=add-resource.yml&title=Add+Resource%3A+) | [Add a resource (from issue) to website code](../add-resource) |
