@@ -1,4 +1,12 @@
-Since no changes can be made directly in the main branch, a branch must always be created or an existing branch must be used. The changes can then be transferred to the main branch using a pull request. We recommend that the person who changed the content creates a pull request and another person performs the pull request. This way, the other person can also review the content that was changed before it gets to the main branch or the website. We call this review.
+Since no changes can be made directly in the main branch, a branch must always be created or an existing branch must be used. The changes can then be transferred to the main branch using a pull request! 
+
+> Note: keep in mind, in case you do not exactly know where to edit: 
+> 
+> **Fork fist, edit and then send your Pull Request back!**
+
+We recommend that the person who changed the content creates a pull request and another person performs the pull request after review. This way, the other person can double check the content that was changed before it gets to the main branch or the website. We call this **review**.
+
+> For more details regarding the Branches and Workflow: [Git Workflow](../Git-Workflow)
 
 To create a pull request, the following steps must be taken.
 
