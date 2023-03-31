@@ -1,6 +1,7 @@
 ## ASKnet.Community website
 
-The official #ASKnet.Community website is of course also running on Github. The content is written in Markdown syntax and is converted to an HTML website by Jekyll. This process is fully automated. I.e. as soon as a content is changed, this process is started automatically. Admittedly one would have to say to be quite exact that all content changes in the branch main triggers the automatic process for publishing, but you can find more about the topic branch also here in the wiki.
+The official #ASKnet.Community website is of course also running on Github. 
+> The content is written in Markdown syntax and is converted to an HTML website by Jekyll. This process is fully automated. I.e. as soon as a content is changed in the main branch, this process is started automatically. You can find more about the topic branch also here in the [Git Workflow](../Git-Workflow) wiki page.
 
 ![Screenshot #ASKnet Community homepage](images/asknet-community-home/screenshot_asknet-community-homepage.jpg)
 
