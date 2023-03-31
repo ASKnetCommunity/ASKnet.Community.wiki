@@ -1,5 +1,5 @@
 Git has different branches: main, content, development. You could describe it as follows: 
-> Branches are a snapshot of all contents, i.e. files and directories of the main branch. This means that you can make changes in one branch without breaking anything in the main branch. If you want more information about Git workflow, [click here](../Git-Workflow) When you are satisfied with your changes, you can merge them back into the main branch. Synch between Branches or fork and send via Pull Request to merge: [Perform pull Request](../Pull-Request). 
+> Branches are a snapshot of all contents, i.e. files and directories of the main branch. This means that you can make changes in one branch without breaking anything in the main branch. If you want more information about Git workflow, [click here](Git-Workflow) When you are satisfied with your changes, you can merge them back into the main branch. Synch between Branches or fork and send via Pull Request to merge: [Perform pull Request](Pull-Request). 
 
 You can create as many (feature) branches as you want/need. In this case of #ASKnet, we are dealing with three constant branches:
 

@@ -34,7 +34,7 @@ As soon as the changes from the development branch are merged into the main bran
 
 If images, texts or documents are to be changed or added, they are initially stored in the content branch and only transferred to the main branch with a Pull request.
 
-To do this, you must switch to the content branch before making any changes. More information about [Change content in content branch](../change-content-in-content-branch).
+To do this, you must switch to the content branch before making any changes. More information about [Change content in content branch](change-content-in-content-branch).
 
 > :information_source: A preview is unfortunately only possible locally and not directly in this Github repository. There is still the possibility to fork the project and there you can activate Github Pages ([more information about Github pages](github-pages)). To preview locally, a web server including Jekyll can easily be started using Docker. [more information about setting up a local environment](jekyll-docker-local).
 

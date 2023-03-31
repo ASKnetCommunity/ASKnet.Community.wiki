@@ -6,7 +6,7 @@ Since no changes can be made directly in the main branch, a branch must always b
 
 We recommend that the person who changed the content creates a pull request and another person performs the pull request after review. This way, the other person can double check the content that was changed before it gets to the main branch or the website. We call this **review**.
 
-> For more details regarding the Branches and Workflow: [Git Workflow](../Git-Workflow)
+> For more details regarding the Branches and Workflow: [Git Workflow](Git-Workflow)
 
 To create a pull request, the following steps must be taken.
 
