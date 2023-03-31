@@ -18,8 +18,12 @@ The official #ASKnet.Community website is of course also running on Github.
 
 > :exclamation: Issues are ways to write down and manage tasks BUT DO NOT add direct changes code, a developer/maintainer needs to pick this up.
 
-## Technical Documentation
-- Specs
-- [Workflows](../Git-Workflow) (Git Setup, Pull Requests, Merge Cycle, Local Setup, Content Review, Release)
-- HowTo - [add/update Content](add-update-content)  - [add Images](../add-images) - [prepare Website Review](../website-review)
+### Technical Documentation
+- [Specs/Credits](https://github.com/ASKnetCommunity/ASKnet.Community#credits)
+- Workflows
+  - [Git-Workflow](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/Git-Workflow)
+  - [Pull Requests](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/Pull-Request)
+  - [Local development](https://github.com/ASKnetCommunity/ASKnet.Community/wiki/development)
+  - Content Review
+  - [Releases](https://github.com/ASKnetCommunity/ASKnet.Community/releases)
 - References
