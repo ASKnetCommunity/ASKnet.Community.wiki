@@ -1,4 +1,4 @@
-## ASKnet.Community website
+## ASKnet.Community Website
 
 The official #ASKnet.Community website is of course also running on Github. 
 > The content is written in Markdown syntax and is converted to an HTML website by Jekyll. This process is fully automated. I.e. as soon as a content is changed in the main branch, this process is started automatically. You can find more about the topic branch also here in the [Git Workflow](../Git-Workflow) wiki page.
