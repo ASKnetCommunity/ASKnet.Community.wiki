@@ -1,3 +1,5 @@
+You can run the website locally on your computer and develop it.
+
 Requirements:
 
 - git ([how to install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git))
